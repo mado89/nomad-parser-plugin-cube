@@ -9,12 +9,17 @@ class NewParserEntryPoint(ParserEntryPoint):
         # from cube.parsers.cubeparser import CubeParser
         from cube.parsers.cubeparser import CubeParser
 
+<<<<<<< ours
         return CubeParser(**self.dict())
+=======
+        return NewParser(**self.model_dump())
+>>>>>>> theirs
 
 
 parser_entry_point = NewParserEntryPoint(
     name='NewParser',
     description='New parser entry point configuration.',
+<<<<<<< ours
     mainfile_name_re='.*dat',
 )
 
@@ -30,4 +35,7 @@ uuparser_entry_point = UUParserEntryPoint(
   name='UUParser',
   description='New parser entry point configuration.',
   mainfile_name_re='.*cif',
+=======
+    mainfile_name_re=r'.*\.newmainfilename',
+>>>>>>> theirs
 )
